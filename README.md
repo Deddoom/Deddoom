@@ -20,5 +20,5 @@ im currently just gaming :)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Deddoom&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
-  ## 💰 You can help me by Donating USDT on trc20 wallet
+  ## 💰 You can help me by Donating USDT on trc20
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](TPzGoyS3k7gBqB4RGqiwUPwskfdN2YziEA) 
